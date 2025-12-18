@@ -39,3 +39,4 @@ public class InventoryTransaction {
                 id, productId, type, changeAmount, createdAt, note);
     }
 }
+//my first git push

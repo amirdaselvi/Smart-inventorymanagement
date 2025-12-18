@@ -8,3 +8,5 @@ public interface TransactionDAO {
     List<InventoryTransaction> findByProductId(int productId) throws Exception;
     List<InventoryTransaction> findAll() throws Exception;
 }
+//my first git push
+

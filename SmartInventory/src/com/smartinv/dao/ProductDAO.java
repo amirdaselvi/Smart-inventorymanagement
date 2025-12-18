@@ -12,3 +12,4 @@ public interface ProductDAO {
     Product update(Product p) throws Exception;
     boolean delete(int id) throws Exception;
 }
+//my first git push
